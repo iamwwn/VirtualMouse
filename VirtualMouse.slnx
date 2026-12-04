@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VirtualMouse.Android/VirtualMouse.Android.csproj" />
+    <Project Path="src/VirtualMouse.Core/VirtualMouse.Core.csproj" />
+    <Project Path="src/VirtualMouse.Server/VirtualMouse.Server.csproj" />
+    <Project Path="src/VirtualMouse.Server.Gui/VirtualMouse.Server.Gui.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/VirtualMouse.Tests/VirtualMouse.Tests.csproj" />
+  </Folder>
+</Solution>

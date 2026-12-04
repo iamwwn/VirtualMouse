@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Virtual Mouse</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_button">Settings</string>
+    <string name="back_description">Back</string>
+
+    <!-- Status -->
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_disconnected_hint">Disconnected · Open Settings to connect</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_connected_target">Connected · %1$s</string>
+    <string name="status_paused">Disconnected · App moved to background</string>
+    <string name="status_disconnected_reason">Disconnected: %1$s</string>
+
+    <!-- Touchpad & Mouse Buttons -->
+    <string name="pad_ready">Slide to move · Tap to click · Two-finger tap to double-click</string>
+    <string name="pad_disabled">Connect in Settings to enable touchpad</string>
+    <string name="pad_content_description">Touchpad area</string>
+    <string name="left_button">Left</string>
+    <string name="left_button_held">Left (Held)</string>
+    <string name="left_button_description">Left mouse button, press to hold for drag</string>
+    <string name="left_button_held_description">Left mouse button is held, tap or lift finger to release</string>
+    <string name="right_button">Right</string>
+    <string name="right_button_description">Right mouse button</string>
+
+    <!-- Settings: Connection -->
+    <string name="section_connection">Connection</string>
+    <string name="connection_mode">Connection Mode</string>
+    <string name="mode_network">Network (LAN)</string>
+    <string name="mode_bluetooth">Bluetooth (RFCOMM)</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+
+    <!-- Settings: Network -->
+    <string name="section_network">Network Settings</string>
+    <string name="host_label">Computer IPv4 Address</string>
+    <string name="host_hint">e.g. 192.168.1.10</string>
+    <string name="port_label">TCP Port</string>
+    <string name="port_hint">49527</string>
+    <string name="code_label">6-Digit Pairing Code</string>
+    <string name="code_hint">Shown on VirtualMouse.Server</string>
+    <string name="network_note">Use only on a trusted local network. Pairing code is not saved.</string>
+    <string name="invalid_address">Please enter a valid IPv4 address and port (1024–65535).</string>
+    <string name="invalid_code">Please enter the 6-digit hex pairing code shown on the server.</string>
+
+    <!-- Settings: Bluetooth -->
+    <string name="section_bluetooth">Bluetooth Settings</string>
+    <string name="bluetooth_device_label">Paired Computer</string>
+    <string name="bluetooth_select">Select Paired Computer</string>
+    <string name="bluetooth_note">Pair your computer in Android Bluetooth settings first. Classic Bluetooth (RFCOMM) is required.</string>
+    <string name="bluetooth_disabled">Bluetooth is unavailable or turned off.</string>
+    <string name="bluetooth_no_devices">No paired classic Bluetooth devices found. Pair your computer in system settings first.</string>
+    <string name="bluetooth_permission">Nearby Devices permission is required for Bluetooth connections.</string>
+    <string name="bluetooth_select_required">Please select a paired Bluetooth computer first.</string>
+
+    <!-- Settings: General -->
+    <string name="section_general">General</string>
+    <string name="sensitivity_label">Pointer Sensitivity (%1$s×)</string>
+    <string name="handedness_label">Hand Mode</string>
+    <string name="handedness_right">Right-handed (Buttons bottom-left)</string>
+    <string name="handedness_left">Left-handed (Buttons bottom-right)</string>
+    <string name="language_label">Language</string>
+    <string name="language_system">Follow System</string>
+    <string name="language_en">English</string>
+    <string name="language_zh">简体中文</string>
+
+    <!-- Localized Error Messages -->
+    <string name="err_protocol_mismatch">Incompatible server protocol version.</string>
+    <string name="err_send_queue_full">Connection is too slow. Check Wi-Fi or Bluetooth and reconnect.</string>
+    <string name="err_unexpected_message">Server returned an unexpected message.</string>
+    <string name="err_connection_closed">Server closed the connection.</string>
+    <string name="err_auth_failed">Invalid pairing code or incompatible protocol version.</string>
+    <string name="err_controller_busy">Another device is already controlling the computer.</string>
+    <string name="err_pairing_throttled">Too many failed pairing attempts. Please wait 30 seconds.</string>
+    <string name="err_rate_limit">Touch events sent too frequently; connection closed.</string>
+    <string name="err_invalid_input">Server rejected an invalid mouse command.</string>
+    <string name="err_server">Server error: %1$s</string>
+    <string name="err_bt_create">Unable to create Bluetooth RFCOMM socket.</string>
+    <string name="err_bt_timeout">Bluetooth connection timed out. Ensure RFCOMM is enabled on the server.</string>
+    <string name="err_bt_connect">Failed to connect to Bluetooth RFCOMM service: %1$s</string>
+    <string name="err_bt_stream">Unable to open Bluetooth data stream.</string>
+</resources>
