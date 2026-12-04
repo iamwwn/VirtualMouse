@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">虚拟鼠标</string>
+    <string name="settings_title">设置</string>
+    <string name="settings_button">设置</string>
+    <string name="back_description">返回</string>
+
+    <!-- Status -->
+    <string name="status_disconnected">未连接</string>
+    <string name="status_disconnected_hint">未连接 · 请在设置中连接电脑</string>
+    <string name="status_connecting">连接中…</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_connected_target">已连接 · %1$s</string>
+    <string name="status_paused">已断开 · App 进入后台或屏幕关闭</string>
+    <string name="status_disconnected_reason">连接已断开：%1$s</string>
+
+    <!-- Touchpad & Mouse Buttons -->
+    <string name="pad_ready">单指滑动移动 · 轻点左键 · 双指轻点双击</string>
+    <string name="pad_disabled">请在设置中连接电脑后使用触控板</string>
+    <string name="pad_content_description">触控区</string>
+    <string name="left_button">左键</string>
+    <string name="left_button_held">左键（已按住）</string>
+    <string name="left_button_description">鼠标左键，点击可按住拖拽</string>
+    <string name="left_button_held_description">鼠标左键已按住，再次点击或抬手松开</string>
+    <string name="right_button">右键</string>
+    <string name="right_button_description">鼠标右键</string>
+
+    <!-- Settings: Connection -->
+    <string name="section_connection">连接状态</string>
+    <string name="connection_mode">连接方式</string>
+    <string name="mode_network">网络（局域网）</string>
+    <string name="mode_bluetooth">蓝牙（RFCOMM）</string>
+    <string name="connect">连接电脑</string>
+    <string name="disconnect">断开连接</string>
+
+    <!-- Settings: Network -->
+    <string name="section_network">网络连接设置</string>
+    <string name="host_label">电脑 IPv4 地址</string>
+    <string name="host_hint">例如 192.168.1.10</string>
+    <string name="port_label">TCP 端口</string>
+    <string name="port_hint">49527</string>
+    <string name="code_label">6 位配对码</string>
+    <string name="code_hint">电脑服务端显示的 6 位十六进制码</string>
+    <string name="network_note">IP 仅用于可信局域网，配对码不会被保存。</string>
+    <string name="invalid_address">请输入有效的电脑 IPv4 地址和端口（1024–65535）。</string>
+    <string name="invalid_code">请输入电脑显示的 6 位十六进制配对码。</string>
+
+    <!-- Settings: Bluetooth -->
+    <string name="section_bluetooth">蓝牙连接设置</string>
+    <string name="bluetooth_device_label">已配对的电脑</string>
+    <string name="bluetooth_select">选择已配对的电脑</string>
+    <string name="bluetooth_note">使用前请先在系统蓝牙设置中配对电脑，需要支持经典蓝牙（RFCOMM）。</string>
+    <string name="bluetooth_disabled">蓝牙不可用或未开启，请检查系统设置。</string>
+    <string name="bluetooth_no_devices">没有已配对的经典蓝牙设备，请先在系统设置中配对电脑。</string>
+    <string name="bluetooth_permission">需要允许「附近设备」权限才能连接蓝牙。</string>
+    <string name="bluetooth_select_required">请先选择一台已配对的蓝牙电脑。</string>
+
+    <!-- Settings: General -->
+    <string name="section_general">通用设置</string>
+    <string name="sensitivity_label">指针灵敏度（%1$s×）</string>
+    <string name="handedness_label">左右手模式</string>
+    <string name="handedness_right">右手（按键在左下角）</string>
+    <string name="handedness_left">左手（按键在右下角）</string>
+    <string name="language_label">语言 / Language</string>
+    <string name="language_system">跟随系统</string>
+    <string name="language_en">English</string>
+    <string name="language_zh">简体中文</string>
+
+    <!-- Localized Error Messages -->
+    <string name="err_protocol_mismatch">电脑端协议版本不兼容。</string>
+    <string name="err_send_queue_full">连接发送过慢，请检查 Wi-Fi 或蓝牙后重新连接。</string>
+    <string name="err_unexpected_message">电脑端返回了意外的消息。</string>
+    <string name="err_connection_closed">电脑端已关闭连接。</string>
+    <string name="err_auth_failed">配对码错误或协议版本不兼容。</string>
+    <string name="err_controller_busy">已有其他设备控制电脑，请先断开它。</string>
+    <string name="err_pairing_throttled">配对失败次数过多，请等待 30 秒。</string>
+    <string name="err_rate_limit">触摸事件过于频繁，连接已关闭。</string>
+    <string name="err_invalid_input">电脑端拒绝了无效的鼠标指令。</string>
+    <string name="err_server">电脑端错误：%1$s</string>
+    <string name="err_bt_create">无法创建蓝牙 RFCOMM 连接。</string>
+    <string name="err_bt_timeout">蓝牙连接超时，请确认电脑已启动 RFCOMM 服务。</string>
+    <string name="err_bt_connect">无法连接蓝牙 RFCOMM 服务：%1$s</string>
+    <string name="err_bt_stream">无法打开蓝牙数据流。</string>
+</resources>
