@@ -18,12 +18,12 @@
     <string name="pad_ready">单指滑动移动 · 轻点左键 · 双指轻点双击</string>
     <string name="pad_disabled">请在设置中连接电脑后使用触控板</string>
     <string name="pad_content_description">触控区</string>
-    <string name="left_button">左键</string>
+    <string name="left_button">左键（未按下）</string>
     <string name="left_button_held">左键（已按住）</string>
-    <string name="left_button_description">鼠标左键，点击可按住拖拽</string>
+    <string name="left_button_description">鼠标左键按下或未按下，按下状态时可点击屏幕触控区域或在触控区域用手指按下拖拽</string>
     <string name="left_button_held_description">鼠标左键已按住，再次点击或抬手松开</string>
     <string name="right_button">右键</string>
-    <string name="right_button_description">鼠标右键</string>
+    <string name="right_button_description">模拟鼠标右键点击</string>
 
     <!-- Settings: Connection -->
     <string name="section_connection">连接状态</string>

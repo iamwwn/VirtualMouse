@@ -13,7 +13,7 @@ Hope this little tool can reach hundreds of millions of Android users around the
 - Native Android app (C# / .NET for Android) for 64-bit ARM64 and x86_64 devices running Android 7.0 or later, with in-app English / Simplified Chinese switching (Follow System, English, Simplified Chinese).
 - Connect over a local IP network or classic Bluetooth RFCOMM. Only IP connections require a six-character pairing code. Connection controls, network/Bluetooth settings, sensitivity, handedness, and language live on a dedicated **Settings** screen.
 - Tap with one finger to left-click or tap with two fingers at the same time to double-click. Taps with three or more fingers do not click.
-- Stacked **Left** and **Right** mouse buttons below the touchpad, aligned bottom-left in Right-handed mode (default) or bottom-right in Left-handed mode. Press **Left** to hold the left mouse button for dragging; press it again, end the touchpad gesture, or press **Right** to release it.
+- Stacked **Left (Not Pressed)** and **Right** buttons below the touchpad are designed for thumb operation, aligned bottom-left in Right-handed mode (default) or bottom-right in Left-handed mode. Tap **Left (Not Pressed)** to simulate pressing the left mouse button, then drag a finger on the touchpad to select content. Tap the left button again, end the touchpad gesture, or tap **Right** to release it. Tap **Right** to simulate a right mouse click.
 - Move the pointer with one finger and adjust pointer sensitivity (`0.5×–3.0×`, default `2.3×`) in **Settings**. Multi-finger movement, long presses, and canceled gestures do not trigger clicks.
 - One device can control the mouse at a time. The screen stays awake while connected, and the connection persists across **Settings**, screen rotation, and language switches; it disconnects when the app goes into the background, the screen locks, or the connection is lost.
 - Heartbeats, message length and input range checks, connection limits, and rate limiting for failed pairing attempts.
@@ -107,7 +107,7 @@ Use `--port 49528` to change the port or `--dry-run` to log input without inject
 | Slide one finger | Move the pointer; sensitivity is adjustable in **Settings** (`0.5×–3.0×`, default `2.3×`) |
 | Tap with one finger | Left-click |
 | Tap with two fingers at the same time, lifting both within about 300 ms | Double-click |
-| Press **Left** (`左键`), then tap or slide one finger | Hold the left mouse button (label changes to **Left (Held)** / `左键（已按住）`); press **Left** again, lift your finger, or press **Right** to release |
+| Tap **Left (Not Pressed)** (`左键（未按下）`), then tap or slide one finger | Hold the left mouse button (label changes to **Left (Held)** / `左键（已按住）`); tap the left button again, lift your finger, or tap **Right** to release |
 | Press **Right** (`右键`) | Release the left button if held, then right-click once |
 
 Tapping the touchpad while a hold is active releases the button without sending an extra click. Taps with three or more fingers do not click. In **Settings → General**, you can switch between **Right-handed (Buttons bottom-left)** (default) and **Left-handed (Buttons bottom-right)** layouts, as well as adjust sensitivity and app language.
