@@ -18,12 +18,12 @@
     <string name="pad_ready">Slide to move · Tap to click · Two-finger tap to double-click</string>
     <string name="pad_disabled">Connect in Settings to enable touchpad</string>
     <string name="pad_content_description">Touchpad area</string>
-    <string name="left_button">Left</string>
+    <string name="left_button">Left (Not Pressed)</string>
     <string name="left_button_held">Left (Held)</string>
-    <string name="left_button_description">Left mouse button, press to hold for drag</string>
+    <string name="left_button_description">Left mouse button pressed or not pressed. When pressed, tap the touch area or press and drag with your finger.</string>
     <string name="left_button_held_description">Left mouse button is held, tap or lift finger to release</string>
     <string name="right_button">Right</string>
-    <string name="right_button_description">Right mouse button</string>
+    <string name="right_button_description">Simulate a right mouse click</string>
 
     <!-- Settings: Connection -->
     <string name="section_connection">Connection</string>
